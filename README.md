@@ -31,6 +31,8 @@ Sonra tarayıcıda:
 |---|---|
 | Ana sayfa (EN) | <http://localhost:8000/> |
 | Ana sayfa (TR) | <http://localhost:8000/tr/> |
+| Granny's Food Truck (EN) | <http://localhost:8000/grannys-food-truck/> |
+| Granny's Food Truck (TR) | <http://localhost:8000/tr/grannys-food-truck/> |
 | Pro Football Agency (EN) | <http://localhost:8000/pro-football-agent/> |
 | Pro Football Agency (TR) | <http://localhost:8000/tr/pro-football-agent/> |
 | Gizlilik metni (EN) | <http://localhost:8000/privacy/pro-football-agent/en.html> |
@@ -43,12 +45,15 @@ Durdurmak için `Ctrl+C`.
 ```
 index.html                          İngilizce ana sayfa
 tr/index.html                       Türkçe ana sayfa
+grannys-food-truck/index.html       Oyun tanıtımı (EN)
+tr/grannys-food-truck/index.html    Oyun tanıtımı (TR)
 pro-football-agent/index.html       Oyun tanıtımı (EN)
 tr/pro-football-agent/index.html    Oyun tanıtımı (TR)
 privacy/pro-football-agent/en.html  Gizlilik metni (EN)
 privacy/pro-football-agent/tr.html  Gizlilik metni (TR)
 assets/css/site.css                 Sitenin tek stil dosyası
-assets/img/                         İkonlar (oyun deposundan üretildi)
+assets/img/                         İkonlar ve görseller (oyun depolarından üretildi)
+assets/fonts/                       DynaPuff (Granny's Food Truck sayfaları, SIL OFL)
 _planning/                          Çalışma notları — sitede bağlantısı yok ama
                                     yayımlanıyor; aşağıya bak
 .nojekyll                           Jekyll devre dışı
@@ -75,7 +80,37 @@ for size, name in [(256, "pro-football-agent-icon-256.png"),
 PY
 ```
 
-Oyunun ekran görüntüsü henüz yok; sahte oyun ekranı üretilmedi.
+Pro Football Agency'nin ekran görüntüsü henüz yok; sahte oyun ekranı üretilmedi.
+
+### Granny's Food Truck görselleri
+
+`assets/img/grannys-food-truck/` altındakiler `FastFoodMobile` deposunun
+`Store/` klasöründen üretildi (kaynağa dokunulmadı):
+
+| Dosya | Kaynak |
+|---|---|
+| `icon-256.png`, `icon-180.png` | `Store/play-icon-512.png`, ölçeklendi |
+| `feature-{en,tr}.jpg` | `Store/feature/feature_{en,tr}.png` (1024×500, JPEG); sayfadaki afiş ve Open Graph / Twitter kart görseli |
+| `screens/*_{en,tr}.webp` | `Store/screens/<dil>/framed/` (Play'deki 8 yazılı ekran görüntüsü), 720×1280 WebP |
+| `trailer-poster-{en,tr}.webp` | `Store/video/final/GrannysFoodTruck_Promo_{EN,TR}.mp4` videosunun 1,2. saniyesi, 540×960 WebP |
+
+`assets/fonts/dynapuff-bold.woff`: oyunun fontu DynaPuff Bold
+(`Assets/_Project/Art/Fonts/DynaPuff-Bold.ttf`), Latin ve Türkçe harflere
+indirilmiş alt küme. Lisansı yanında (`DynaPuff-OFL.txt`). Yalnızca Granny's
+Food Truck sayfalarında (`<body class="gft">`) kullanılıyor.
+
+`assets/img/google-play-badge-{en,tr}.png`: Google'ın resmî "Google Play'den
+alın" rozetleri (`play.google.com/intl/en_us/badges/static/images/badges/<dil>_badge_web_generic.png`).
+Yalnızca dosyanın saydam kenarı kırpıldı; rozetin kendisine dokunulmadı. Google'ın
+kuralları: boy en az 28 px, dört yanda rozet boyunun dörtte biri kadar boşluk,
+renk ve oran değişmez, Türkçe sayfada Türkçe rozet.
+
+### Tanıtım videosu
+
+Sayfa açılınca YouTube'dan hiçbir şey yüklenmiyor: yerel bir kapak görseli ve
+oynat düğmesi duruyor. Oynat'a basılınca `youtube-nocookie.com` oynatıcısı yerine
+geçiyor; JavaScript kapalıysa bağlantı videoyu YouTube'da açıyor. Video kimlikleri
+sayfalarda `data-yt` özelliğinde (EN `V7FCgEAMjwU`, TR `VS7OXngdl4s`).
 
 ## Yayınlama
 
