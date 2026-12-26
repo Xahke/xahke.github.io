@@ -33,6 +33,8 @@ Sonra tarayıcıda:
 | Ana sayfa (TR) | <http://localhost:8000/tr/> |
 | Granny's Food Truck (EN) | <http://localhost:8000/grannys-food-truck/> |
 | Granny's Food Truck (TR) | <http://localhost:8000/tr/grannys-food-truck/> |
+| Hurda Efsane / Junk Legend (EN) | <http://localhost:8000/hurda-efsane/> |
+| Hurda Efsane (TR) | <http://localhost:8000/tr/hurda-efsane/> |
 | Pro Football Agency (EN) | <http://localhost:8000/pro-football-agent/> |
 | Pro Football Agency (TR) | <http://localhost:8000/tr/pro-football-agent/> |
 | Gizlilik metni (EN) | <http://localhost:8000/privacy/pro-football-agent/en.html> |
@@ -49,11 +51,15 @@ grannys-food-truck/index.html       Oyun tanıtımı (EN)
 tr/grannys-food-truck/index.html    Oyun tanıtımı (TR)
 pro-football-agent/index.html       Oyun tanıtımı (EN)
 tr/pro-football-agent/index.html    Oyun tanıtımı (TR)
+hurda-efsane/index.html             Oyun tanıtımı (EN, Junk Legend)
+tr/hurda-efsane/index.html          Oyun tanıtımı (TR)
+privacy/hurda-efsane/{en,tr}.html   Gizlilik metni (EN, TR)
 privacy/pro-football-agent/en.html  Gizlilik metni (EN)
 privacy/pro-football-agent/tr.html  Gizlilik metni (TR)
 assets/css/site.css                 Sitenin tek stil dosyası
 assets/img/                         İkonlar ve görseller (oyun depolarından üretildi)
-assets/fonts/                       DynaPuff (Granny's Food Truck sayfaları, SIL OFL)
+assets/fonts/                       DynaPuff (Granny's Food Truck) ve Nunito (Hurda
+                                    Efsane) sayfaları için, SIL OFL
 _planning/                          Çalışma notları — sitede bağlantısı yok ama
                                     yayımlanıyor; aşağıya bak
 .nojekyll                           Jekyll devre dışı
@@ -105,6 +111,19 @@ Yalnızca dosyanın saydam kenarı kırpıldı; rozetin kendisine dokunulmadı. 
 kuralları: boy en az 28 px, dört yanda rozet boyunun dörtte biri kadar boşluk,
 renk ve oran değişmez, Türkçe sayfada Türkçe rozet.
 
+### Hurda Efsane görselleri
+
+`assets/img/hurda-efsane/` altındakiler oyunun mağaza görsellerinden küçültüldü:
+sekiz yazılı ekran görüntüsü 720×1440 WebP, 1024×500 afiş WebP (sayfada) ve JPEG
+(Open Graph / Twitter kartında), 512'lik ikondan 256, 192 ve 180 px.
+`assets/fonts/nunito-regular.woff` oyunun fontunun Latin ve Türkçe harflere
+indirilmiş alt kümesi; lisansı yanında (`Nunito-OFL.txt`). Yalnızca
+`<body class="hurda">` sayfalarında kullanılıyor.
+
+Oyun henüz yayında değil: sayfalarda "Yakında / Coming soon" yazıyor, Play
+bağlantısı ve rozeti yok. Yayımlandığında iki oyun sayfası, iki ana sayfa kartı
+ve gizlilik metinlerindeki "Uygulamanın durumu" satırı birlikte güncellenecek.
+
 ### Tanıtım videosu
 
 Sayfa açılınca YouTube'dan hiçbir şey yüklenmiyor: yerel bir kapak görseli ve
@@ -147,6 +166,11 @@ açılışta sorulan doğum yılı, Google Play satın almaları, puanlama pence
 yedekleme, silme ve saklama bölümleri güncel. Uygulamanın reklam ya da satın alma
 davranışı değiştiğinde iki dildeki metin, o sürüm yayımlanmadan önce birlikte
 güncelleniyor.
+
+`privacy/hurda-efsane/` altındaki metin, 1.1.0 paketinin manifesti ve kaynak kodu
+incelenerek yazıldı: internet izni, reklam, satın alma ve analiz kitaplığı yok;
+tek cihaz izni titreşim. Manifestte `allowBackup` yazmadığı için Android'in
+varsayılanı (açık) geçerli; metin bu yüzden Google yedeğini ayrıca anlatıyor.
 
 ## Destek
 
