@@ -3,9 +3,9 @@
 Xahke games — official website and support.
 
 Muhammed Berkin Karaca'nın bağımsız oyun geliştirici sitesi. Düz HTML ve CSS;
-framework, bundler, npm bağımlılığı ve arka uç yok. Harici font, analitik,
-reklam, takip pikseli, çerez banner'ı ve iletişim formu da yok — sistem fontları
-ve depodaki yerel dosyalar yeterli.
+framework, bundler, npm bağımlılığı ve arka uç yok; tek küçük betik
+`assets/js/site.js`. Harici font, analitik, reklam, takip pikseli, çerez banner'ı
+ve iletişim formu da yok — depodaki yerel dosyalar yeterli.
 
 Planlanan adres: <https://xahke.github.io>
 
@@ -57,13 +57,29 @@ privacy/hurda-efsane/{en,tr}.html   Gizlilik metni (EN, TR)
 privacy/pro-football-agent/en.html  Gizlilik metni (EN)
 privacy/pro-football-agent/tr.html  Gizlilik metni (TR)
 assets/css/site.css                 Sitenin tek stil dosyası
+assets/js/site.js                   Kapı geçişi, mini oyunlar, büyük görsel, video
+assets/img/sahne/                   Kapı sahneleri, mini oyun parçaları, özellik ikonları
 assets/img/                         İkonlar ve görseller (oyun depolarından üretildi)
-assets/fonts/                       DynaPuff (Granny's Food Truck) ve Nunito (Hurda
-                                    Efsane) sayfaları için, SIL OFL
+assets/fonts/                       Barlow Condensed, Nunito ve DynaPuff (hepsi SIL OFL)
 _planning/                          Çalışma notları — sitede bağlantısı yok ama
                                     yayımlanıyor; aşağıya bak
 .nojekyll                           Jekyll devre dışı
 ```
+
+### Tasarım: üç kapı
+
+Her oyun bir kapı. Ana sayfada kapılar yan yana (telefonda alt alta) duruyor;
+tıklanan kapı ekranı kaplıyor ve oyunun sayfası aynı sahneyle açılıyor. Sahne
+HTML'i ana sayfada, oyun sayfasının girişinde ve "Diğer oyunlar" bölümünde aynı;
+birini değiştirirsen hepsini değiştir. Oyun renkleri ve başlık fontu `site.css`
+içindeki `.g` (Granny's), `.h` (Hurda Efsane) ve `.f` (Pro Football) sınıflarında.
+
+Her oyun sayfasında oyundan küçük bir parça oynanıyor: burger tezgâhı, araba
+yıkama, maaş pazarlığı. JavaScript kapalıyken kapılar düz bağlantı olarak çalışır.
+Cihazda "hareketi azalt" açıksa animasyonlar kapanır. Hiçbir şey kaydedilmez.
+
+`assets/img/sahne/` içindekiler oyunların kendi çizimlerinden küçültüldü.
+`pasli.webp`, `temiz.webp` üzerine betikle pas ve çamur eklenerek üretildi.
 
 ### Görseller
 
@@ -102,8 +118,8 @@ Pro Football Agency'nin ekran görüntüsü henüz yok; sahte oyun ekranı üret
 
 `assets/fonts/dynapuff-bold.woff`: oyunun fontu DynaPuff Bold
 (`Assets/_Project/Art/Fonts/DynaPuff-Bold.ttf`), Latin ve Türkçe harflere
-indirilmiş alt küme. Lisansı yanında (`DynaPuff-OFL.txt`). Yalnızca Granny's
-Food Truck sayfalarında (`<body class="gft">`) kullanılıyor.
+indirilmiş alt küme. Lisansı yanında (`DynaPuff-OFL.txt`). Granny's Food Truck
+başlıklarında (`.g`) kullanılıyor.
 
 `assets/img/google-play-badge-{en,tr}.png`: Google'ın resmî "Google Play'den
 alın" rozetleri (`play.google.com/intl/en_us/badges/static/images/badges/<dil>_badge_web_generic.png`).
@@ -117,8 +133,8 @@ renk ve oran değişmez, Türkçe sayfada Türkçe rozet.
 sekiz yazılı ekran görüntüsü 720×1440 WebP, 1024×500 afiş WebP (sayfada) ve JPEG
 (Open Graph / Twitter kartında), 512'lik ikondan 256, 192 ve 180 px.
 `assets/fonts/nunito-regular.woff` oyunun fontunun Latin ve Türkçe harflere
-indirilmiş alt kümesi; lisansı yanında (`Nunito-OFL.txt`). Yalnızca
-`<body class="hurda">` sayfalarında kullanılıyor.
+indirilmiş alt kümesi; lisansı yanında (`Nunito-OFL.txt`). Bütün sitenin gövde
+yazısı ve Hurda Efsane başlıkları bununla.
 
 Oyun henüz yayında değil: sayfalarda "Yakında / Coming soon" yazıyor, Play
 bağlantısı ve rozeti yok. Yayımlandığında iki oyun sayfası, iki ana sayfa kartı

@@ -5,155 +5,62 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Xahke — Bağımsız oyun geliştiricisi</title>
 <meta name="description" content="Xahke, Muhammed Berkin Karaca'nın bağımsız oyun geliştirme adı. Yemek oyunu Granny's Food Truck ve futbol menajerliği simülasyonu Pro Football Agency, Android için Google Play'de yayında. Araba yenileme oyunu Hurda Efsane yakında geliyor.">
-<meta name="theme-color" content="#0B111E">
+<meta name="theme-color" content="#1c1512">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/pro-football-agent-icon-96.png">
 <link rel="alternate" hreflang="tr" href="https://xahke.github.io/tr/">
 <link rel="alternate" hreflang="en" href="https://xahke.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://xahke.github.io/">
 <link rel="canonical" href="https://xahke.github.io/tr/">
+<link rel="preload" href="/assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/dynapuff-bold.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
 </head>
-<body>
+<body class="ev">
 <a class="skip" href="#main">İçeriğe geç</a>
-
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="/tr/"><span class="dot" aria-hidden="true"></span>Xahke</a>
-    <nav aria-label="Ana menü">
-      <ul>
-        <li><a href="/tr/" aria-current="page">Ana sayfa</a></li>
-        <li><a href="/tr/grannys-food-truck/">Granny's Food Truck</a></li>
-        <li><a href="/tr/pro-football-agent/">Pro Football Agency</a></li>
-        <li><a href="/tr/hurda-efsane/">Hurda Efsane</a></li>
-        <li><a href="/privacy/pro-football-agent/tr.html">Gizlilik</a></li>
-        <li><a href="mailto:xahkeee@gmail.com">Destek</a></li>
-        <li>
-          <span class="lang-switch">
-            <a href="/" hreflang="en" lang="en">EN</a>
-            <a href="/tr/" hreflang="tr" aria-current="true">TR</a>
-          </span>
-        </li>
-      </ul>
-    </nav>
-  </div>
+<header class="ust">
+  <a class="marka" href="/tr/" aria-current="page">Xahke</a>
+  <nav class="menu" aria-label="Ana menü"><a href="#about">Hakkında</a><a href="/" hreflang="en" lang="en">EN</a><a href="/tr/" hreflang="tr" aria-current="true">TR</a></nav>
 </header>
 
 <main id="main">
-
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Bağımsız oyun geliştiricisi</p>
-        <h1>Xahke</h1>
-        <p class="lead">Muhammed Berkin Karaca'nın tek kişilik oyun geliştirme adı. Küçük ölçekli, çevrimdışı çalışan mobil oyunlar. Oyunların geliştirilmesini ve desteğini kendim yürütüyorum.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="/tr/pro-football-agent/">Pro Football Agency'yi gör</a>
-          <a class="btn btn-ghost" href="mailto:xahkeee@gmail.com">Destek e-postası</a>
-        </div>
-      </div>
-      <img class="hero-art" src="/assets/img/pro-football-agent-icon-256.png" width="256" height="256"
-           alt="Pro Football Agency uygulama ikonu: ışıklandırılmış bir sahada, futbol topunun üzerinde el sıkışan bir menajer ve bir oyuncu.">
-    </div>
-  </section>
-
-  <section id="oyunlar">
-    <div class="wrap">
-      <h2>Oyunlar</h2>
-      <div class="game-card">
-        <img src="/assets/img/grannys-food-truck-icon-96.png" width="96" height="96"
-             alt="Granny's Food Truck uygulama ikonu.">
-        <div class="game-body">
-          <p><span class="badge">Google Play'de yeni</span></p>
-          <h3>Granny's Food Truck</h3>
-          <p class="muted">Nine, eski yemek kamyonetinin anahtarlarını ve tarif defterini sana verdi. Basit dokunuşlarla sosisli, burger, sandviç ve pizza hazırla; kamyonetle otuz şehirlik bir dünya turuna çık.</p>
-          <p class="muted"><small>Android · Ücretsiz; reklamlı, isteğe bağlı satın alma var · Türkçe ve İngilizce · İnternetsiz oynanır</small></p>
-          <div class="game-actions">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xahke.grannysfoodtruck&amp;hl=tr" rel="noopener">Google Play'de gör</a>
-            <a class="btn btn-ghost" href="/tr/grannys-food-truck/">Oyun ayrıntıları</a>
-            <a class="btn btn-ghost" href="/privacy/grannys-food-truck/tr.html">Gizlilik metni</a>
-          </div>
-        </div>
-      </div>
-      <div class="game-card">
-        <img src="/assets/img/pro-football-agent-icon-96.png" width="96" height="96"
-             alt="Pro Football Agency uygulama ikonu.">
-        <div class="game-body">
-          <p><span class="badge">Google Play'de</span></p>
-          <h3>Pro Football Agency</h3>
-          <p class="muted">Bir futbol takımını değil, futbolcuların kariyerlerini yönetiyorsun. Yetenekleri keşfet, sözleşmelerini imzala, pazarlığı sen yap ve tanınmayan bir gençten zirveye giden yolu birlikte yürüyün.</p>
-          <p class="muted"><small>Android · Ücretsiz; reklamlı, isteğe bağlı satın alma var · Yedi dil · Tamamen çevrimdışı oynanabilir</small></p>
-          <div class="game-actions">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xahke.profootballagent&amp;hl=tr" rel="noopener">Google Play'de gör</a>
-            <a class="btn btn-ghost" href="/tr/pro-football-agent/">Oyun ayrıntıları</a>
-            <a class="btn btn-ghost" href="/privacy/pro-football-agent/tr.html">Gizlilik metni</a>
-          </div>
-        </div>
-      </div>
-      <div class="game-card">
-        <img src="/assets/img/hurda-efsane/icon-192.webp" width="96" height="96"
-             alt="Hurda Efsane uygulama ikonu.">
-        <div class="game-body">
-          <p><span class="badge">Yakında</span></p>
-          <h3>Hurda Efsane</h3>
-          <p class="muted">Paslı bir külüstür kap; yıka, zımparala, çekiçle, boya. Sonra modifiye et, en iyi teklifi verene sat ve barakanı efsane bir garaja dönüştür.</p>
-          <p class="muted"><small>Android · Reklam yok, uygulama içi satın alma yok · Türkçe ve İngilizce · İnternetsiz oynanır</small></p>
-          <div class="game-actions">
-            <a class="btn btn-ghost" href="/tr/hurda-efsane/">Oyun ayrıntıları</a>
-            <a class="btn btn-ghost" href="/privacy/hurda-efsane/tr.html">Gizlilik metni</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="hakkinda">
-    <div class="wrap">
-      <h2>Hakkında</h2>
-      <p class="lead">Xahke bir stüdyo değil. Kodu yazan, arayüzü çizen ve destek e-postasına cevap veren tek bir geliştirici var.</p>
-      <ul class="cards">
-        <li class="card">
-          <h3>Önce çevrimdışı</h3>
-          <p>Oyunlar ağ bağlantısı olmadan oynanabilecek şekilde kuruluyor. Hesap yok, giriş yok, bağımlı olunan bir sunucumuz yok.</p>
-        </li>
-        <li class="card">
-          <h3>Türkçe ve İngilizce birlikte</h3>
-          <p>Türkçe ve İngilizce birlikte yazılıyor, sonradan eklenmiyor. Pro Football Agency aynı metne İspanyolca, Portekizce, Almanca, Fransızca ve İtalyancayı da ekliyor. Oyunun içinden dili istediğin an değiştirebiliyorsun.</p>
-        </li>
-        <li class="card">
-          <h3>Cevabı bir insan veriyor</h3>
-          <p>Destek e-postası doğrudan geliştiriciye gidiyor. Arada bir talep sistemi ya da sıra yok.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="destek">
-    <div class="wrap">
-      <h2>Destek</h2>
-      <p>Hata bildirimleri, sorular ve geri bildirimler için:
-        <a href="mailto:xahkeee@gmail.com">xahkeee@gmail.com</a>.</p>
-      <p class="muted">Türkçe ya da İngilizce yazman fark etmez. Cihaz modelini ve Android sürümünü eklemen, bir hatayı bulmayı çoğunlukla çok hızlandırıyor.</p>
-      <div class="note">
-        <p><strong>Nereden indirilir?</strong> Pro Football Agency <a href="https://play.google.com/store/apps/details?id=com.xahke.profootballagent&amp;hl=tr" rel="noopener">Google Play</a>'de. Tek resmî kaynak orası; bu site kendi indirme dosyası barındırmıyor.</p>
-      </div>
-    </div>
-  </section>
-
+<div class="kapilar">
+  <a class="kapi g" href="/tr/grannys-food-truck/">
+    <div class="sahne"><img class="bulut" src="/assets/img/sahne/bulut1.webp" alt="" width="500" height="311" style="top:11%;animation-delay:-9s"><img class="bulut" src="/assets/img/sahne/bulut2.webp" alt="" width="500" height="239" style="top:26%;animation-delay:-25s"><svg class="tepe" viewBox="0 0 1100 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7a63f" d="M0 200V120C120 40 230 30 350 95s210 30 320-20 260-40 430 60v65z"/><path fill="#e8863a" d="M0 200v-40c150-60 300-60 450-15s350 0 650-30v85z"/></svg><div class="zem"></div><div class="kamyon"><div class="kasa"><img src="/assets/img/sahne/kamyon.webp" alt="" width="800" height="535"><span class="pencere"><img src="/assets/img/sahne/nine2.webp" alt="" width="600" height="628"></span></div><img class="t" src="/assets/img/sahne/teker.webp" alt="" width="199" height="199"><img class="t" src="/assets/img/sahne/teker.webp" alt="" width="199" height="199"></div></div>
+    <div class="ad"><h2 class="isim">Granny's Food Truck</h2><p>Ninenin kamyonetiyle dünyayı gez, yemek yap.</p></div>
+  </a>
+  <a class="kapi h" href="/tr/hurda-efsane/">
+    <div class="sahne"><div class="isin"></div><div class="zem"></div><img class="araba" src="/assets/img/sahne/araba.webp" alt="" width="1000" height="783"></div>
+    <div class="ad"><h2 class="isim">Hurda Efsane</h2><p>Paslı hurdayı al, efsaneye çevir. Yakında.</p></div>
+  </a>
+  <a class="kapi f" href="/tr/pro-football-agent/">
+    <div class="sahne"><img src="/assets/img/sahne/elsikisma.webp" srcset="/assets/img/sahne/elsikisma-900.webp 900w, /assets/img/sahne/elsikisma.webp 1800w" sizes="(max-width:820px) 130vw, 100vw" alt="" width="1800" height="1800"></div>
+    <div class="ad"><h2 class="isim">Pro Football Agency</h2><p>Futbolcunun menajeri ol, pazarlığı sen yap.</p></div>
+  </a>
+</div>
+<div class="serit"><h1 style="font:inherit;margin:0;letter-spacing:0">Xahke, tek kişinin yaptığı mobil oyunlar. Bir kapı seç, içeri gir.</h1></div>
+<section class="hakkinda" id="about">
+  <h2>Tek kişi, üç oyun.</h2>
+  <div><p class="giris">Xahke, Muhammed Berkin Karaca'nın oyun geliştirme adı. Stüdyo yok, ekip yok: kodu yazan, arayüzü çizen ve destek e-postasına cevap veren aynı kişi.</p><p>Oyunların hepsi internetsiz oynanır, Türkçe ve İngilizcesi baştan birlikte yazılır. Hata bildirirken telefonunun modelini ve Android sürümünü de yazarsan sorunu bulmak çok daha hızlı olur.</p><p><a class="btn" href="mailto:xahkeee@gmail.com">Bana yaz</a></p><p>xahkeee@gmail.com</p></div>
+</section>
 </main>
 
 <footer class="site-foot">
-  <div class="wrap">
-    <ul>
-      <li><a href="/tr/grannys-food-truck/">Granny's Food Truck</a></li>
-      <li><a href="/tr/pro-football-agent/">Pro Football Agency</a></li>
-      <li><a href="/tr/hurda-efsane/">Hurda Efsane</a></li>
-      <li><a href="/privacy/pro-football-agent/tr.html">Gizlilik metni</a></li>
-      <li><a href="mailto:xahkeee@gmail.com">xahkeee@gmail.com</a></li>
-      <li><a href="/" hreflang="en" lang="en">English</a></li>
-    </ul>
-    <p>Xahke — Muhammed Berkin Karaca. Bağımsız oyun geliştiricisi.</p>
-  </div>
+  <ul>
+    <li><a href="/tr/">Ana sayfa</a></li>
+    <li><a href="/tr/grannys-food-truck/">Granny's Food Truck</a></li>
+    <li><a href="/tr/hurda-efsane/">Hurda Efsane</a></li>
+    <li><a href="/tr/pro-football-agent/">Pro Football Agency</a></li>
+    <li><a href="/privacy/grannys-food-truck/tr.html">Gizlilik metni: Granny's Food Truck</a></li>
+    <li><a href="/privacy/hurda-efsane/tr.html">Gizlilik metni: Hurda Efsane</a></li>
+    <li><a href="/privacy/pro-football-agent/tr.html">Gizlilik metni: Pro Football Agency</a></li>
+    <li><a href="mailto:xahkeee@gmail.com">xahkeee@gmail.com</a></li>
+    <li><a href="/" hreflang="en" lang="en">English</a></li>
+  </ul>
+  <p>Xahke, Muhammed Berkin Karaca. Bağımsız oyun geliştiricisi.</p>
+  <p class="trademark">Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır.</p>
 </footer>
 
 </body>

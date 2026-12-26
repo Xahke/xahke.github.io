@@ -5,155 +5,62 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Xahke — Independent game developer</title>
 <meta name="description" content="Xahke is the independent game development label of Muhammed Berkin Karaca. Maker of Granny's Food Truck, a cooking game, and Pro Football Agency, a football agent simulation, both for Android on Google Play. Coming soon: Junk Legend, a car restoration game.">
-<meta name="theme-color" content="#0B111E">
+<meta name="theme-color" content="#1c1512">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/pro-football-agent-icon-96.png">
 <link rel="alternate" hreflang="en" href="https://xahke.github.io/">
 <link rel="alternate" hreflang="tr" href="https://xahke.github.io/tr/">
 <link rel="alternate" hreflang="x-default" href="https://xahke.github.io/">
 <link rel="canonical" href="https://xahke.github.io/">
+<link rel="preload" href="/assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/dynapuff-bold.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
 </head>
-<body>
+<body class="ev">
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span>Xahke</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="/" aria-current="page">Home</a></li>
-        <li><a href="/grannys-food-truck/">Granny's Food Truck</a></li>
-        <li><a href="/pro-football-agent/">Pro Football Agency</a></li>
-        <li><a href="/hurda-efsane/">Junk Legend</a></li>
-        <li><a href="/privacy/pro-football-agent/en.html">Privacy</a></li>
-        <li><a href="mailto:xahkeee@gmail.com">Support</a></li>
-        <li>
-          <span class="lang-switch">
-            <a href="/" hreflang="en" aria-current="true">EN</a>
-            <a href="/tr/" hreflang="tr" lang="tr">TR</a>
-          </span>
-        </li>
-      </ul>
-    </nav>
-  </div>
+<header class="ust">
+  <a class="marka" href="/" aria-current="page">Xahke</a>
+  <nav class="menu" aria-label="Main"><a href="#about">About</a><a href="/" hreflang="en" aria-current="true">EN</a><a href="/tr/" hreflang="tr" lang="tr">TR</a></nav>
 </header>
 
 <main id="main">
-
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Independent game developer</p>
-        <h1>Xahke</h1>
-        <p class="lead">The one-person game development label of Muhammed Berkin Karaca. Small, offline-first mobile games. I handle their development and support myself.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="/pro-football-agent/">See Pro Football Agency</a>
-          <a class="btn btn-ghost" href="mailto:xahkeee@gmail.com">Contact support</a>
-        </div>
-      </div>
-      <img class="hero-art" src="/assets/img/pro-football-agent-icon-256.png" width="256" height="256"
-           alt="Pro Football Agency app icon: an agent and a player shaking hands over a football on a floodlit pitch.">
-    </div>
-  </section>
-
-  <section id="games">
-    <div class="wrap">
-      <h2>Games</h2>
-      <div class="game-card">
-        <img src="/assets/img/grannys-food-truck-icon-96.png" width="96" height="96"
-             alt="Granny's Food Truck app icon.">
-        <div class="game-body">
-          <p><span class="badge">New on Google Play</span></p>
-          <h3>Granny's Food Truck</h3>
-          <p class="muted">Grandma has handed you the keys to her old food truck and her recipe book. Cook hotdogs, burgers, sandwiches and pizza with simple touches, and drive the truck on a world tour of thirty cities.</p>
-          <p class="muted"><small>Android · Free, with ads and optional purchases · English and Turkish · Plays offline</small></p>
-          <div class="game-actions">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xahke.grannysfoodtruck&amp;hl=en" rel="noopener">View on Google Play</a>
-            <a class="btn btn-ghost" href="/grannys-food-truck/">Game details</a>
-            <a class="btn btn-ghost" href="/privacy/grannys-food-truck/en.html">Privacy policy</a>
-          </div>
-        </div>
-      </div>
-      <div class="game-card">
-        <img src="/assets/img/pro-football-agent-icon-96.png" width="96" height="96"
-             alt="Pro Football Agency app icon.">
-        <div class="game-body">
-          <p><span class="badge">On Google Play</span></p>
-          <h3>Pro Football Agency</h3>
-          <p class="muted">You do not manage a football club. You manage the careers of footballers — scout them, sign them, negotiate their contracts and steer them from an unknown teenager to the top of the game.</p>
-          <p class="muted"><small>Android · Free, with ads and optional purchases · Seven languages · Playable fully offline</small></p>
-          <div class="game-actions">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xahke.profootballagent&amp;hl=en" rel="noopener">View on Google Play</a>
-            <a class="btn btn-ghost" href="/pro-football-agent/">Game details</a>
-            <a class="btn btn-ghost" href="/privacy/pro-football-agent/en.html">Privacy policy</a>
-          </div>
-        </div>
-      </div>
-      <div class="game-card">
-        <img src="/assets/img/hurda-efsane/icon-192.webp" width="96" height="96"
-             alt="Junk Legend app icon.">
-        <div class="game-body">
-          <p><span class="badge">Coming soon</span></p>
-          <h3>Junk Legend</h3>
-          <p class="muted">Grab a rusty wreck, wash it, sand it, hammer it back into shape and paint it. Then customize it and sell it to the best bidder, and grow your shack into a legendary garage.</p>
-          <p class="muted"><small>Android · No ads, no in-app purchases · English and Turkish · Plays offline</small></p>
-          <div class="game-actions">
-            <a class="btn btn-ghost" href="/hurda-efsane/">Game details</a>
-            <a class="btn btn-ghost" href="/privacy/hurda-efsane/en.html">Privacy policy</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <h2>About</h2>
-      <p class="lead">Xahke is not a studio. It is one developer writing the code, drawing the interface and answering the support mail.</p>
-      <ul class="cards">
-        <li class="card">
-          <h3>Offline first</h3>
-          <p>The games are built to be playable without a network connection. No account, no login, no server of ours to depend on.</p>
-        </li>
-        <li class="card">
-          <h3>Turkish and English together</h3>
-          <p>Turkish and English are written together, not bolted on afterwards. Pro Football Agency adds Spanish, Portuguese, German, French and Italian on the same text. You can switch language at any time inside the game.</p>
-        </li>
-        <li class="card">
-          <h3>Answered by a person</h3>
-          <p>Support mail goes straight to the developer. There is no ticket system and no queue in between.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="support">
-    <div class="wrap">
-      <h2>Support</h2>
-      <p>Bug reports, questions and feedback are all welcome at
-        <a href="mailto:xahkeee@gmail.com">xahkeee@gmail.com</a>.</p>
-      <p class="muted">Writing in Turkish or English is equally fine. Telling us the device model and Android version usually makes a bug much faster to find.</p>
-      <div class="note">
-        <p><strong>Where to get it.</strong> Pro Football Agency is on <a href="https://play.google.com/store/apps/details?id=com.xahke.profootballagent&amp;hl=en" rel="noopener">Google Play</a>. That is the only official source; this site hosts no download of its own.</p>
-      </div>
-    </div>
-  </section>
-
+<div class="kapilar">
+  <a class="kapi g" href="/grannys-food-truck/">
+    <div class="sahne"><img class="bulut" src="/assets/img/sahne/bulut1.webp" alt="" width="500" height="311" style="top:11%;animation-delay:-9s"><img class="bulut" src="/assets/img/sahne/bulut2.webp" alt="" width="500" height="239" style="top:26%;animation-delay:-25s"><svg class="tepe" viewBox="0 0 1100 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7a63f" d="M0 200V120C120 40 230 30 350 95s210 30 320-20 260-40 430 60v65z"/><path fill="#e8863a" d="M0 200v-40c150-60 300-60 450-15s350 0 650-30v85z"/></svg><div class="zem"></div><div class="kamyon"><div class="kasa"><img src="/assets/img/sahne/kamyon.webp" alt="" width="800" height="535"><span class="pencere"><img src="/assets/img/sahne/nine2.webp" alt="" width="600" height="628"></span></div><img class="t" src="/assets/img/sahne/teker.webp" alt="" width="199" height="199"><img class="t" src="/assets/img/sahne/teker.webp" alt="" width="199" height="199"></div></div>
+    <div class="ad"><h2 class="isim">Granny's Food Truck</h2><p>Take Grandma's truck around the world and cook.</p></div>
+  </a>
+  <a class="kapi h" href="/hurda-efsane/">
+    <div class="sahne"><div class="isin"></div><div class="zem"></div><img class="araba" src="/assets/img/sahne/araba.webp" alt="" width="1000" height="783"></div>
+    <div class="ad"><h2 class="isim">Junk Legend</h2><p>Turn rusty wrecks into legends. Coming soon.</p></div>
+  </a>
+  <a class="kapi f" href="/pro-football-agent/">
+    <div class="sahne"><img src="/assets/img/sahne/elsikisma.webp" srcset="/assets/img/sahne/elsikisma-900.webp 900w, /assets/img/sahne/elsikisma.webp 1800w" sizes="(max-width:820px) 130vw, 100vw" alt="" width="1800" height="1800"></div>
+    <div class="ad"><h2 class="isim">Pro Football Agency</h2><p>Be the footballer's agent and strike the deal.</p></div>
+  </a>
+</div>
+<div class="serit"><h1 style="font:inherit;margin:0;letter-spacing:0">Xahke is one person making mobile games. Pick a door and step in.</h1></div>
+<section class="hakkinda" id="about">
+  <h2>One person, three games.</h2>
+  <div><p class="giris">Xahke is the game development name of Muhammed Berkin Karaca. No studio, no team: the person who writes the code also draws the interface and answers the support mail.</p><p>Every game can be played offline, and the Turkish and English texts are written together from the start. If you report a bug, adding your phone model and Android version makes it much quicker to find.</p><p><a class="btn" href="mailto:xahkeee@gmail.com">Write to me</a></p><p>xahkeee@gmail.com</p></div>
+</section>
 </main>
 
 <footer class="site-foot">
-  <div class="wrap">
-    <ul>
-      <li><a href="/grannys-food-truck/">Granny's Food Truck</a></li>
-      <li><a href="/pro-football-agent/">Pro Football Agency</a></li>
-      <li><a href="/hurda-efsane/">Junk Legend</a></li>
-      <li><a href="/privacy/pro-football-agent/en.html">Privacy policy</a></li>
-      <li><a href="mailto:xahkeee@gmail.com">xahkeee@gmail.com</a></li>
-      <li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
-    </ul>
-    <p>Xahke — Muhammed Berkin Karaca. Independent game developer.</p>
-  </div>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/grannys-food-truck/">Granny's Food Truck</a></li>
+    <li><a href="/hurda-efsane/">Junk Legend</a></li>
+    <li><a href="/pro-football-agent/">Pro Football Agency</a></li>
+    <li><a href="/privacy/grannys-food-truck/en.html">Privacy policy: Granny's Food Truck</a></li>
+    <li><a href="/privacy/hurda-efsane/en.html">Privacy policy: Junk Legend</a></li>
+    <li><a href="/privacy/pro-football-agent/en.html">Privacy policy: Pro Football Agency</a></li>
+    <li><a href="mailto:xahkeee@gmail.com">xahkeee@gmail.com</a></li>
+    <li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+  </ul>
+  <p>Xahke, Muhammed Berkin Karaca. Independent game developer.</p>
+  <p class="trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </footer>
 
 </body>
