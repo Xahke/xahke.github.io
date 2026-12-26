@@ -96,7 +96,7 @@ button,input{font:inherit;color:inherit}
 @keyframes ser{to{transform:translateX(-92px)}}
 .bulut{position:absolute;left:100%;width:230px;animation:bulut 34s linear infinite}
 @keyframes bulut{to{transform:translateX(calc(-100vw - 260px))}}
-.kamyon{--k:min(430px,46vh,27vw);position:absolute;left:50%;bottom:calc(var(--yer) - 2.6vh);width:var(--k);margin-left:calc(var(--k)/-2);aspect-ratio:800/535;transition:width .75s var(--e),margin .75s var(--e)}
+.kamyon{--k:min(430px,46vh,27vw);position:absolute;left:50%;bottom:calc(var(--yer) - 1.4vh);width:var(--k);margin-left:calc(var(--k)/-2);aspect-ratio:800/535;transition:width .75s var(--e),margin .75s var(--e)}
 .on .kamyon{--k:min(560px,50vh,84vw)}
 .kasa{position:absolute;inset:0;animation:zip .45s ease-in-out infinite alternate}
 .kasa>img{width:100%}
@@ -104,8 +104,9 @@ button,input{font:inherit;color:inherit}
 .pencere{position:absolute;left:14.5%;top:35%;width:45%;height:35.5%;overflow:hidden}
 .pencere img{position:absolute;left:22%;bottom:-46%;width:58%;transition:transform .5s var(--yay)}
 .kapi:hover .pencere img,.on .pencere img{transform:translateY(-16%)}
-.kamyon .t{position:absolute;width:19%;bottom:-6.5%;left:18.5%;animation:don .8s linear infinite}
-.kamyon .t+.t{left:75%}
+/* Çamurluk boşluklarının merkezi (çizimden ölçüldü): x %22,6 ve %78,1, y %96,6. */
+.kamyon .t{position:absolute;width:16.6%;bottom:-9%;left:14.3%;animation:don .8s linear infinite}
+.kamyon .t+.t{left:69.8%}
 
 .kapi.h .sahne{background:#ffcb2e}
 .isin{position:absolute;left:50%;top:40%;width:135vmax;height:135vmax;margin:-67.5vmax;border-radius:50%;background:repeating-conic-gradient(#ff9514 0 9deg,#ffcb2e 9deg 18deg);animation:don 110s linear infinite}
