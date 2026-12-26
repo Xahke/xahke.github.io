@@ -52,8 +52,7 @@ button,input{font:inherit;color:inherit}
 .menu a[aria-current=true]{background:var(--ink);color:#fff}
 
 /* ---------- kapılar ---------- */
-.kapilar{--s:5vw;display:flex;height:calc(100svh - var(--serit));min-height:520px;overflow:hidden;background:var(--ink);transition:height .75s var(--e)}
-.ev{--serit:84px}
+.kapilar{--s:5vw;display:flex;height:100svh;min-height:520px;overflow:hidden;background:var(--ink);transition:height .75s var(--e)}
 .kapi{--yer:33%;position:relative;flex:1 1 0;min-width:0;overflow:hidden;display:block;background:var(--bg);color:var(--fg);text-decoration:none}
 .kapilar .kapi{transition:flex-grow .75s var(--e),margin .75s var(--e),clip-path .75s var(--e);clip-path:polygon(var(--s) 0,100% 0,calc(100% - var(--s)) 100%,0 100%);animation:gir .9s var(--e) both}
 .kapilar .kapi:first-child{clip-path:polygon(0 0,100% 0,calc(100% - var(--s)) 100%,0 100%)}
@@ -121,9 +120,7 @@ button,input{font:inherit;color:inherit}
 .durgun *{animation-play-state:paused!important}
 
 /* ---------- ana sayfanın altı ---------- */
-.serit{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px;padding:14px var(--p)}
-.serit p{max-width:70ch;line-height:1.45}
-.hakkinda{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:30px clamp(30px,6vw,100px);padding:clamp(60px,11vh,120px) var(--p);border-top:1px solid var(--hat)}
+.hakkinda{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:30px clamp(30px,6vw,100px);padding:clamp(60px,11vh,120px) var(--p)}
 .hakkinda div{display:grid;gap:18px}
 .hakkinda .btn{background:var(--ink);color:#fff;justify-self:start}
 
@@ -259,7 +256,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
   .ev .kapi:first-child:not(.on) .kamyon{--k:min(200px,22vh)}
   .ev .kapi:first-child:not(.on){--yer:36%}
   .bulut{width:120px}.kapi.g .zem::before{top:0;height:4px}
-  .ev{--serit:0px}.serit{padding-block:26px;flex-direction:column;align-items:flex-start}
+  
   .kapi.on{--yer:47%}
   .kapi.on .ad,.kapi.on:first-child .ad{left:var(--p);width:calc(100% - 2*var(--p));top:calc(100% - var(--yer) + 24px)}
   .kapilar .kapi.on .kamyon{--k:min(340px,40vh);right:calc(50% - var(--k)/2)}
